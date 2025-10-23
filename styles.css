@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: hsl(30, 38%, 92%);
+    font-family: 'Montserrat', sans-serif;
+    
+}
+
+#desktop-img {
+    display: none;
+}
+
+#mobile-img {
+    width: 360px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.product-info {
+    background-color: hsl(0, 0%, 100%);
+    padding: 15px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.product-category {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: hsl(228, 12%, 48%);
+    margin: 15px 20px;
+}
+
+.product-name {
+    font-family: 'Fraunces', serif;
+    max-width: 300px;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.description {
+    margin-right: 10px;
+    color: hsl(228, 12%, 48%);
+    max-width: 280px;
+    margin-left: 20px;
+    line-height: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    font-size:14px
+}
+
+.price-info {
+    display: flex;
+    align-items: start;
+}
+
+.price {
+    margin-left: 20px;
+    color: hsl(158, 36%, 37%);
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.old-price {
+    color: hsl(228, 12%, 48%);
+    text-decoration: line-through;
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: 14px;
+    margin-left: 20px;
+    transform: translateY(7px);
+}
+
+.add-btn {
+    margin-left: 20px;
+    text-decoration: none;
+    padding: 16px 95px;
+    background-color: hsl(158, 36%, 37%);
+    align-self: center;
+    border-radius: 10px;
+    display: inline-block;
+    color: hsl(0, 0%, 100%);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.add-btn svg {
+    transform: translateY(1px);
+}
+
+
+#btn-text {
+    margin-left: 10px;
+}
+
+.add-btn:hover {
+    background-color: hsl(158, 42%, 18%);
+}
+
+
+@media (min-width: 900px) {
+    #mobile-img {
+        display: none;
+    }
+
+    #desktop-img {
+        display:block;
+        height: 400px;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+    }
+
+    .main {
+        flex-direction: row;
+    }
+
+    .add-btn {
+        padding: 16px 80px;
+        margin-bottom: 5px;
+    }
+
+    .product-info {
+        border-bottom-left-radius: 0px;
+        border-top-right-radius: 10px;
+    }
+
+    .description {
+        min-width: 280px;
+    }
+}
